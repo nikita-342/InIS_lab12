@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f3f4f8;
+  color: #15161a;
+  font-family: Inter, Arial, sans-serif;
+}
+
+button,
+input,
+a {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: default;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid #635bff;
+  outline-offset: 2px;
+}
+
+.render-note {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: baseline;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 0 20px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: #efedff;
+  color: #3d35c4;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.render-note time {
+  font-weight: 700;
+}

@@ -1,0 +1,22 @@
+{
+  "name": "lab12",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "concurrently -n api,web -c blue,magenta \"npm --prefix api run dev\" \"nuxt dev --port 3020 --host 127.0.0.1\"",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "start": "node .output/server/index.mjs",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "nuxt": "4.5.2",
+    "plotly.js-dist-min": "^4.3.1",
+    "vue": "^3.5.40",
+    "vue-router": "^5.2.0"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
